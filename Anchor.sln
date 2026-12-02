@@ -19,6 +19,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Docs", "Docs", "{02EA681E-C
 		src\annotations\README.md = src\annotations\README.md
 		src\agent\README.md = src\agent\README.md
 		README.md = README.md
+		src\Anchor.MCPServer\README.md = src\Anchor.MCPServer\README.md
 	EndProjectSection
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{8C1EB6B3-A40E-4964-8913-154B82B68535}"
